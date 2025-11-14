@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NPM Sign Up</title>
+<link rel="icon" href="https://static-production.npmjs.com/338e4905a2684ca96e08c7780fc68412.png">
+<style>
+  body {
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background: #fff;
+    padding: 20px;
+    margin: 0;
+  }
+  .signup-container {
+    max-width: 400px;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+    padding: 30px 25px;
+    box-sizing: border-box;
+    border-radius: 5px;
+  }
+  .signup-container h2 {
+    margin-top: 0;
+    font-weight: 600;
+    font-size: 24px;
+  }
+  label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: 600;
+  }
+  input[type="text"],
+  input[type="email"],
+  input[type="password"] {
+    width: 100%;
+    padding: 10px 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    box-sizing: border-box;
+  }
+  /* .password-container {
+    position: relative;
+  } */
+  .show-btn {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    color: #0073e6;
+  }
+  p.note {
+    font-size: 12px;
+    color: #666;
+    margin-top: 5px;
+  }
+  label.checkbox-label {
+    font-weight: normal;
+    margin: 20px 0 10px;
+    display: flex;
+    align-items: center;
+  }
+  label.checkbox-label input {
+    margin-right: 10px;
+  }
+  .checkbox-label a {
+    color: #0073e6;
+    text-decoration: underline;
+  }
+  button.signup-btn {
+    width: 100%;
+    padding: 10px 0;
+    background-color: #0073e6;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+  }
+  button.signup-btn:disabled {
+    background-color: #aaa;
+    cursor: not-allowed;
+  }
+  .signin-link {
+    text-align: center;
+    margin: 20px 0 0;
+    font-size: 14px;
+  }
+  .signin-link a {
+    color: #0073e6;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  svg{
+    width: 200px;
+    display: block;
+    /* justify-content: center; */
+    margin: auto;
+  
+  }
+</style>
+</head>
+<body>
+<svg viewBox="0 0 780 250" aria-hidden="true"><path fill="#231F20" d="M240,250h100v-50h100V0H240V250z M340,50h50v100h-50V50z M480,0v200h100V50h50v150h50V50h50v150h50V0H480z M0,200h100V50h50v150h50V0H0V200z" stroke-width="5" stroke="#f7f7f7"></path></svg>
+<div class="signup-container">
+  <h2>Sign Up</h2>
+  <form id="signup-form">
+    <label for="username">Username *</label>
+    <input type="text" id="username" name="username" required />
+    
+    <label for="email">Email address</label>
+    <input type="email" id="email" name="email" />
+    <p class="note">
+      Your email address will be added to the metadata of packages that you publish, so it may be seen publicly.
+    </p>
+
+    <label for="password">Password</label>
+    <div class="password-container">
+      <input type="password" id="password" name="password" required minlength="10" />
+      <button type="button" class="show-btn" onclick="togglePassword()">Show</button>
+    </div>
+    <p class="note">Minimum of 10 characters and must meet our <a href="#">password guidelines</a></p>
+
+    <label class="checkbox-label">
+      <input type="checkbox" id="agree" required />
+     <p> I agree to the <a href="">End User License Agreement</a>and <a href="">the Privacy Policy. *</a></p>
+    </label>
+
+    <button type="submit" id="submit-btn" class="signup-btn" disabled>Create an Account</button>
+  </form>
+
+  <p class="signin-link">
+    Already have an account? <a href="#">Sign In</a>
+  </p>
+</div>
+
+
+</body>
+</html>
